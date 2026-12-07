@@ -1,12 +1,13 @@
-# Projekt PKNSLOW
-PKNSLOW to gra typu point-and-click stworzona w PenguinMod, inspirowana grami survival horror oraz mechaniką monitorowania pomieszczeń za pomocą kamer.
+# Projekt SYZYF
+Projekt SYZYF to gra typu point-and-click stworzona w PenguinMod, inspirowana grami survival horror oraz mechaniką monitorowania pomieszczeń za pomocą kamer.
 # Główne założenia
 Celem gracza jest przetrwanie jednej nocy trwającej 7 minut, co w świecie gry odpowiada 6 godzinom. W trakcie rozgrywki gracz musi odpierać ataki animatroników, obserwować ich zachowanie oraz odpowiednio reagować na pojawiające się zagrożenia.
-Rozgrywka podzielona jest na 12 etapów, z których każdy reprezentuje pół godziny w świecie gry i trwa około 35 sekund.
+Rozgrywka podzielona jest na 6 etapów, z których każdy reprezentuje godzine w świecie gry i trwa około 70 sekund.
 Na początku każdego etapu gracz wybiera przeciwnika, z którym będzie musiał się zmierzyć. Wybór przeciwników wpływa na poziom trudności oraz sposób prowadzenia rozgrywki.
-# System punktów i ulepszeń
-Za wybieranie i pokonywanie kolejnych przeciwników gracz otrzymuje punkty. Zdobyta waluta może zostać wykorzystana do zakupu ulepszeń, które pomagają w przetrwaniu kolejnych etapów.
-Gracz musi więc zdecydować, czy wybrać łatwiejszego przeciwnika i bezpieczniej zdobywać punkty, czy podjąć większe ryzyko, aby uzyskać większą nagrodę.
+# ~System punktów i ulepszeń~
+~Za wybieranie i pokonywanie kolejnych przeciwników gracz otrzymuje punkty. Zdobyta waluta może zostać wykorzystana do zakupu ulepszeń, które pomagają w przetrwaniu kolejnych etapów.
+Gracz musi więc zdecydować, czy wybrać łatwiejszego przeciwnika i bezpieczniej zdobywać punkty, czy podjąć większe ryzyko, aby uzyskać większą nagrodę.~
+***SCRAPPED***
 # Poziomy trudności
 * Easy - przeciwnicy o prostych i łatwych do przewidzenia mechanikach.
 * Medium - przeciwnicy wymagający większej uwagi i szybszego reagowania.
@@ -14,6 +15,7 @@ Gracz musi więc zdecydować, czy wybrać łatwiejszego przeciwnika i bezpieczni
 Wraz z postępem nocy dostępni są przeciwnicy z coraz wyższych poziomów trudności. Gracz rozpoczyna od Easy, następnie przechodzi do Medium, a pod koniec nocy mierzy się z przeciwnikami Hard.
 # Animatroniki
 W grze planowanych jest 18 unikalnych animatroników. Każdy z nich posiada własną mechanikę działania, wymagającą od gracza innego sposobu reagowania.
+*Na dzień aktualny (7.12.2026) jest ich 8*
 ## Tymek - Easy
 Tymek powoli przemieszcza się w kierunku biura gracza. Jego pozycję można śledzić za pomocą kamer. Gracz musi obserwować jego trasę i w odpowiednim momencie zamknąć właściwe drzwi, aby uniemożliwić mu wejście.
 ## Michał - Hard
@@ -38,7 +40,7 @@ Po jego zauważeniu należy kliknąć odpowiednie miejsce na kamerze. Jeśli gra
 Gracz jak go wybierze, pobiera bilet i musi go oddać o danej godzinie.
 ## Mimic - Hard
 Mimic mimikuje dzwięki innych przeciwników.
-## X - Easy
+## Mangle - Easy
 Pojawia się w wentylacji. Jeśli usłyszysz trzy puknięcia z rzędu, musisz zamknąć drzwi, aby uniknąć ataku.
 ## Bonnet - Medium
 Losowo pojawia się w biurze, jeśli korzystasz z kamer. Aby uniknąć śmierci, musisz kliknąć jej nos, zanim będzie za późno.
@@ -63,8 +65,8 @@ Gracz musi jednocześnie:
 * kontrolować drzwi,
 * reagować na unikalne mechaniki animatroników,
 *	podejmować decyzje dotyczące wyboru przeciwników,
-*	zdobywać punkty,
-*	kupować i wykorzystywać ulepszenia,
+*	~zdobywać punkty~,
+*	~kupować i wykorzystywać ulepszenia~,
 *	zarządzać dostępnymi zasobami,
 *	oraz przede wszystkim przetrwać pełne 7 minut rozgrywki.
 Każdy przeciwnik wymusza na graczu inny sposób działania, dzięki czemu kolejne etapy nocy stają się coraz bardziej wymagające. Sukces zależy nie tylko od szybkości reakcji, ale również od obserwacji, zarządzania zasobami i podejmowania właściwych decyzji.
